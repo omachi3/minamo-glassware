@@ -75,7 +75,7 @@ a { color: inherit; }
 .hero-photo { position: relative; margin: 0; max-width: 100%; aspect-ratio: 747 / 451; overflow: hidden; background: #e9e8e4; }
 .hero-photo img { width: 100%; height: 100%; object-fit: cover; display: block; }
 /* 写真は常に明るいので、写真の上の文字は固定色 */
-.hero-title { position: absolute; top: 9%; right: 5%; text-align: right; color: #2b3a52; }
+.hero-title { position: absolute; top: 9%; right: 5%; text-align: right; color: #2b3a52; padding: 1.1rem 1.4rem 1.3rem; background: rgba(250,247,243,.78); -webkit-backdrop-filter: blur(6px); backdrop-filter: blur(6px); }
 .hero-title .eyebrow { color: #4f6a64; }
 .hero h1 { font-size: clamp(1.6rem, 4.2vw, 3.2rem); letter-spacing: .1em; margin-top: .5rem; }
 .hero h1 em { font-style: normal; color: #2f7d6d; }
@@ -83,7 +83,7 @@ a { color: inherit; }
 .hero-body p { max-width: 34em; color: var(--muted); min-width: 0; }
 .hero .cta { display: flex; gap: .8rem; flex-wrap: wrap; }
 @media (max-width: 640px) {
-  .hero-title { position: static; text-align: left; color: var(--ink); }
+  .hero-title { position: static; text-align: left; color: var(--ink); padding: 0; background: none; -webkit-backdrop-filter: none; backdrop-filter: none; }
   .hero-title .eyebrow { color: var(--edge); }
   .hero h1 em { color: var(--edge); }
   .hero .wrap { gap: 1.4rem; }
@@ -186,7 +186,7 @@ footer b { font-family: var(--f-display); letter-spacing: .32em; font-size: 1rem
     <div class="wrap">
       <div class="hero-visual">
         <figure class="hero-photo">
-          <img src="img/hero-table.png" alt="白いテーブルクロスの上に並ぶワイングラス、ボウル、マグ、ぶどうを盛った皿などのガラスの器">
+          <img src="img/hero-table.jpg" alt="日の差すテーブルに並ぶグラスと、長く伸びる影">
         </figure>
         <div class="hero-title">
           <div class="eyebrow">Hand-blown glassware</div>
@@ -288,7 +288,7 @@ footer b { font-family: var(--f-display); letter-spacing: .32em; font-size: 1rem
 <footer>
   <div class="wrap">
     <b>MINAMO</b>
-    <span>このページはデザインサンプルです。店舗名・住所・価格は架空のものです。</span>
+    <span>このページはデザインサンプルです。店舗名・住所・価格は架空のものです。写真: Harper Sunday / Alexandr Popadin（Unsplash）</span>
   </div>
 </footer>
 
@@ -305,7 +305,7 @@ footer b { font-family: var(--f-display); letter-spacing: .32em; font-size: 1rem
   };
   var items = [
     { name: "水紋タンブラー", shape: "tumbler", color: "透明", tint: "transparent", group: "clear", price: 4400, spec: [["容量","280ml"],["口径","Ø78"],["高さ","110"],["重さ","180g"]] },
-    { name: "朝露ワイングラス", shape: "wine", img: "img/asatsuyu-wine.png", color: "透明", tint: "transparent", group: "clear", price: 6600, spec: [["容量","360ml"],["口径","Ø66"],["高さ","175"],["重さ","150g"]] },
+    { name: "朝露ワイングラス", shape: "wine", img: "img/asatsuyu-wine.jpg", color: "透明", tint: "transparent", group: "clear", price: 6600, spec: [["容量","360ml"],["口径","Ø66"],["高さ","175"],["重さ","150g"]] },
     { name: "波紋ボウル", shape: "bowl", color: "青磁", tint: "#8fc2b4", group: "color", price: 5500, spec: [["容量","500ml"],["口径","Ø150"],["高さ","62"],["重さ","320g"]] },
     { name: "氷面プレート", shape: "plate", color: "透明", tint: "transparent", group: "clear", price: 6050, spec: [["直径","Ø210"],["高さ","22"],["肉厚","4mm"],["重さ","480g"]] },
     { name: "琥珀ピッチャー", shape: "pitcher", color: "琥珀", tint: "#c98a3c", group: "color", price: 13200, spec: [["容量","900ml"],["口径","Ø84"],["高さ","190"],["重さ","560g"]] },
